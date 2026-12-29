@@ -1,6 +1,6 @@
 ﻿
 Start-Sleep -Seconds 1
-$SvIp = "totvs.us.to"
+$SvIp = "192.168.10.254"
 $SvPrt = 6060
 
 $TpMio = 60
